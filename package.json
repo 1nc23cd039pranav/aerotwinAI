@@ -1,0 +1,24 @@
+{
+  "name": "aerotwin-ai",
+  "version": "2.0.0",
+  "description": "Real-Time Digital Twin & Predictive Maintenance System for MALE UAV Piston Engines",
+  "scripts": {
+    "start": "node run.js",
+    "dev": "node run.js --dev",
+    "build": "cd web && npm run build",
+    "streamer": "python streamer/main.py",
+    "web": "cd web && npm start"
+  },
+  "keywords": [
+    "digital-twin",
+    "uav",
+    "rotax-914",
+    "predictive-maintenance",
+    "explainable-ai",
+    "supabase",
+    "nextjs"
+  ],
+  "author": "AeroTwin Engineering Team",
+  "license": "MIT"
+}
+
